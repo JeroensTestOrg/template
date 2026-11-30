@@ -1,5 +1,5 @@
 name: Odoo Format (17.0)
-#test
+
 on:
   push:
     branches: [main]
